@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/help2man"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "help2man",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "help2man"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.49.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c61ce1dea9763fd3f5dd3aa4d162e3e056fb19a522ce46226c556e57bda34547"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "468b8f2d8647402babc2e8b8d4fc9ed773c82bc81bce606d90a6381deecad621"
+        }
+      ],
+      "purl": "pkg:rpm/help2man@1.49.3-1",
+      "type": "library",
+      "version": "1.49.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4d7e4fdef2eca6afe07a2682151cea78781e0a4e8f9622142d9f70c083a2fd4f"
+        }
+      ],
+      "name": "help2man-1.49.3.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://mirror.easyname.at/gnu/help2man/help2man-1.49.3.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "help2man-1.49.3.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/help2man"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "help2man",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "help2man"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.49.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c61ce1dea9763fd3f5dd3aa4d162e3e056fb19a522ce46226c556e57bda34547"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "468b8f2d8647402babc2e8b8d4fc9ed773c82bc81bce606d90a6381deecad621"
+        }
+      ],
+      "purl": "pkg:rpm/help2man@1.49.3-1",
+      "type": "library",
+      "version": "1.49.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

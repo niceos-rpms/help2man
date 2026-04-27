@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:help2man:help2man:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/help2man@1.49.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "468b8f2d8647402babc2e8b8d4fc9ed773c82bc81bce606d90a6381deecad621",
+  "metadata_format": 2,
+  "package_dir": "help2man",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/help2man.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "help2man-1.49.3.tar.xz",
+        "gost12": "17a62ff35301c55af0619d73882eb9898214abd2a8d09dc47200333d518655ce",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "help2man-1.49.3.tar.xz",
+        "remote_url": "https://mirror.easyname.at/gnu/help2man/help2man-1.49.3.tar.xz",
+        "sha256": "4d7e4fdef2eca6afe07a2682151cea78781e0a4e8f9622142d9f70c083a2fd4f",
+        "size": 228472,
+        "token": "https://mirror.easyname.at/gnu/help2man/help2man-1.49.3.tar.xz",
+        "wanted": "help2man-1.49.3.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.49.3-1",
+    "gost12": "3e9ed9105ad75744b015fdcf097d309ca8a2929402a1883a0256f8739d5f0130",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "help2man",
+    "preprocessed_sha256": "96d685f7380021eccdb1cfb9c5d20e51662059b4f84a1904c926fb1be93f36db",
+    "release": "1",
+    "sha256": "c61ce1dea9763fd3f5dd3aa4d162e3e056fb19a522ce46226c556e57bda34547",
+    "summary": "Convert man pages from command-line output",
+    "url": "https://www.gnu.org/software/help2man",
+    "version": "1.49.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "mirror.easyname.at",
+      "www.gnu.org"
+    ]
+  }
+}
